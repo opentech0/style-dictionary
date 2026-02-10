@@ -1,13 +1,13 @@
 # Installation
 
 ```shell
-yarn add @antipodes-medical/style-dictionary
+yarn add @opentech0/style-dictionary
 ```
 
 ## Usage
 
 ```javascript
-const StyleDictionary = require('@antipodes-medical/style-dictionary');
+const StyleDictionary = require('@opentech0/style-dictionary');
 
 StyleDictionary.buildAllPlatforms();
 ```"# style-dictionary" 

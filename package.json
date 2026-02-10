@@ -1,0 +1,27 @@
+{
+  "name": "@opentech0/style-dictionary",
+  "version": "3.1.0",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "eslint": "./node_modules/.bin/eslint '**/*.js'",
+    "eslint:fix": "./node_modules/.bin/eslint '**/*.js' --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/opentech0/style-dictionary.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/opentech0/style-dictionary/issues"
+  },
+  "homepage": "https://github.com/opentech0/style-dictionary#readme",
+  "description": "",
+  "devDependencies": {
+    "@opentech0/eslint-config-opentech": "^1.0.5"
+  },
+  "dependencies": {
+    "style-dictionary": "^3.7.0"
+  }
+}
