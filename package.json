@@ -22,6 +22,6 @@
     "@opentech0/eslint-config-opentech": "^1.0.5"
   },
   "dependencies": {
-    "style-dictionary": "^3.7.0"
+    "style-dictionary": "^5.3.2"
   }
 }
